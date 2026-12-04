@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moscow Ballet Academy — Coming Soon</title>
+<meta name="description" content="Moscow Ballet Academy — an independent Australian clothing label. Coming soon.">
+<meta property="og:title" content="Moscow Ballet Academy">
+<meta property="og:description" content="Coming soon.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://moscowballetacademy.store/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23e9e1d4'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='26' fill='%232a2622' text-anchor='middle'%3EMBA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Jost:wght@200;300&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #e9e1d4;
+    --ink: #2a2622;
+    --soft: #8a8075;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    -webkit-font-smoothing: antialiased;
+  }
+  body::before {
+    content: "";
+    position: fixed; inset: -50%;
+    pointer-events: none;
+    opacity: 0.13;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.16 0 0 0 0 0.14 0 0 0 0 0.12 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  body::after {
+    content: "";
+    position: fixed; inset: 0;
+    pointer-events: none;
+    background: radial-gradient(ellipse at center, rgba(233,225,212,0) 45%, rgba(60,50,40,.18) 100%);
+  }
+  main {
+    flex: 1;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    padding: 40px 24px;
+  }
+  h1 {
+    font-family: "Instrument Serif", Georgia, serif;
+    font-weight: 400;
+    font-size: clamp(44px, 9vw, 112px);
+    line-height: 0.86;
+    letter-spacing: -0.03em;
+    text-shadow: 0 0 1px rgba(42,38,34,.35), 0.6px 0 6px rgba(42,38,34,.12);
+  }
+  h1 span { display: block; }
+  .soon {
+    font-family: "Jost", system-ui, sans-serif;
+    font-weight: 200;
+    font-size: 15px;
+    letter-spacing: 0.04em;
+    padding-left: 0.04em;
+    margin-top: clamp(14px, 1.8vw, 22px);
+    color: #f4efe7;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    main > div > * { opacity: 0; animation: fade 1.6s ease forwards; }
+    .soon { animation-delay: .6s !important; }
+    @keyframes fade { to { opacity: 1; } }
+  }
+</style>
+</head>
+<body>
+<main>
+  <div>
+    <h1><span>Moscow Ballet</span><span>Academy</span></h1>
+    <p class="soon">Coming soon</p>
+  </div>
+</main>
+</body>
+</html>
